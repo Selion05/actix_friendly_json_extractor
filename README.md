@@ -5,10 +5,10 @@ A friendly JSON extractor for actix-web with detailed error messages using `serd
 ## Usage
 
 ```rust
-use actix_friendly_json_extractor::FriendlyJson;
+use actix_friendly_json_extractor::Json;
 
 #[post("/endpoint")]
-async fn handler(payload: FriendlyJson<MyStruct>) -> impl Responder {
+async fn handler(payload: Json<MyStruct>) -> impl Responder {
     // Use payload.into_inner() to access your data
 }
 ```

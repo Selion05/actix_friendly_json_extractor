@@ -10,11 +10,12 @@ keywords = ["actix", "actix-web", "json", "extractor", "serde"]
 categories = ["web-programming"]
 
 [dependencies]
-actix-web = "4"
+actix-web = { version = "4", default-features = false }
 serde = "1.0"
 serde_json = "1.0"
 serde_path_to_error = "0.1"
 futures-util = "0.3"
 
 [dev-dependencies]
+actix-web = { version = "4", default-features = false, features = ["macros"] }
 actix-rt = "2"
